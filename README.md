@@ -38,6 +38,7 @@ I have published technical papers on computing and mathematics.
 - *A PC Neophyte's Guide to Self Defense*, PC Systems & Support (October 1993)
 - *Practicing Safe REXX on the Desktop, or Will They Still Respect My Code in the Morning?*, OS/2 Magazine, Volume 2 Number 2 (February 1995), p. 40 ([2up](https://archive.org/details/OS2Mag/V2N02_OS2Mag_Feb_1995/page/40/mode/2up), [PDF](https://archive.org/download/OS2Mag/V2N02_OS2Mag_Feb_1995.pdf#page=42)) — reprinted in RexxLA Newsletter, [part 1](http://www.rexxla.org/Newsletter/9812safe.html) (December 1998), [part 2](http://www.rexxla.org/Newsletter/9901safe.html) (January 1999)
 - *Practicing Safe REXX in the Enterprise, or Will They Still Respect My Code in the Morning?*, Technical Support (1995)
+- [*Safe REXX on the Desktop and in the Enterprise*](https://github.com/shmuelmetz/Safe-REXX/blob/main/Safe-REXX-Desktop-Enterprise.md) — the merged and updated edition of the two papers above, covering the platforms and dialects in current use
 - [1801.05775](https://arxiv.org/abs/1801.05775) — [*Local Coordinate Spaces: a proposed unification of manifolds and fiber bundles, and associated machinery*](https://arxiv.org/pdf/1801.05775)
 - [1906.11690](https://arxiv.org/abs/1906.11690) — [*Towards a taxonomy of atlases and of morphisms between them*](https://arxiv.org/pdf/1906.11690)
 - [*Testing Successive Switches with BXH and BXLE*](https://github.com/shmuelmetz/Tools/blob/main/Techniques/BXH-switches.tex) (2026), explaining William Collier's 1966 technique
